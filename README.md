@@ -2,6 +2,8 @@
 
 **Website**: [Personal Website](https://ehrensperger.dev/)
 
+**Work profile**: [greh-otera](https://github.com/greh-otera)
+
 #### Workshop and course materials
 Here are materials from some workshops and courses I have contributed to:
 
